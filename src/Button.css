@@ -1,0 +1,8 @@
+.buttonContainer button {
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    margin: 10px;
+}

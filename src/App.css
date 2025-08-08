@@ -1,0 +1,32 @@
+.btnContainer{
+    display: flex;
+}
+
+.cardsContainer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+/* Counter app style */
+/* .container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.counter-container{
+    display: flex;
+    align-items: center;
+}
+
+.counter-container button {
+    padding: 10px;
+    border: none;
+    background-color: black;
+    color: white;
+    margin: 10px
+} */
